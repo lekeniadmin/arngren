@@ -1,0 +1,427 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Arngren</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#F97316',
+        'on-accent': '#0F172A',
+        'accent-container': '#FFEDE6',
+        'on-accent-container': '#552100',
+        'background': '#FFFFFF',
+        'on-background': '#0F172A',
+        'surface': '#F5F7FA',
+        'on-surface': '#0F172A',
+        'surface-variant': '#EBF1FF',
+        'on-surface-variant': '#475569',
+        'border': '#E2E8F0',
+        'outline': '#475569',
+        'outline-variant': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-container': '#C5FFC8',
+        'on-success-container': '#003914',
+        'warning': '#D97706',
+        'on-warning': '#2F1500',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#4D2600',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.6px', fontWeight: '200' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1.28px', fontWeight: '200' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;500;600;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body id="top" class="bg-surface text-on-background font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Minimal Checkout Header (only AG logo left & Secure checkout right) -->
+  <header class="bg-background border-b border-border">
+    <div class="max-w-[1280px] mx-auto px-page-margin py-4 flex items-center justify-between gap-8">
+      <a href="#top" aria-label="Arngren Home" class="shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+        <span data-component-id="typography-monogram-light" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-primary select-none">AG</span>
+      </a>
+
+      <div class="flex items-center gap-2 text-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lock</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Secure checkout</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 pb-section-lg">
+    <div class="max-w-[1280px] mx-auto px-page-margin pt-8">
+
+      <!-- 1. Step Indicator: Cart › Delivery (active) › Payment › Confirmation -->
+      <nav aria-label="Checkout progress" class="mb-8 pb-6 border-b border-border">
+        <ol class="flex items-center gap-3">
+          <li class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+            </span>
+            <a href="#cart" class="hover:underline">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Cart</span>
+            </a>
+          </li>
+          <li aria-hidden="true" class="text-on-surface-variant">›</li>
+          <li class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Delivery</span>
+          </li>
+          <li aria-hidden="true" class="text-on-surface-variant">›</li>
+          <li class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-background border border-border text-on-surface-variant flex items-center justify-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">3</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Payment</span>
+          </li>
+          <li aria-hidden="true" class="text-on-surface-variant">›</li>
+          <li class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-background border border-border text-on-surface-variant flex items-center justify-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">4</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Confirmation</span>
+          </li>
+        </ol>
+      </nav>
+
+      <!-- Two-Column Checkout: 60% Form Left / 40% Order Summary Right -->
+      <div class="grid grid-cols-[60fr_40fr] gap-10 items-start">
+
+        <!-- 2. LEFT (60%): 3 Numbered Form Sections -->
+        <form class="flex flex-col gap-8">
+
+          <!-- Section 1: Contact -->
+          <section class="bg-background border border-border rounded-md p-6 flex flex-col gap-5">
+            <div class="flex items-center gap-3 pb-4 border-b border-border">
+              <span class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">1</span>
+              </span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Contact</h2>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+                <input type="email" value="kari@example.no" placeholder="you@example.no" class="w-full px-3.5 py-2.5 rounded border border-border bg-background text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Mobile number</span>
+                <div class="flex items-center">
+                  <span data-design-text-token="body-md" class="px-3 py-2.5 rounded-l border border-r-0 border-border bg-surface font-body text-body-md text-on-surface-variant">+47</span>
+                  <input type="tel" inputmode="numeric" value="912 34 567" placeholder="912 34 567" class="w-full px-3.5 py-2.5 rounded-r border border-border bg-background text-body-lg text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none">
+                </div>
+              </label>
+            </div>
+          </section>
+
+          <!-- Section 2: Delivery -->
+          <section class="bg-background border border-border rounded-md p-6 flex flex-col gap-5">
+            <div class="flex items-center gap-3 pb-4 border-b border-border">
+              <span class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+              </span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Delivery</h2>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">First name</span>
+                <input type="text" value="Kari" class="w-full px-3.5 py-2.5 rounded border border-border bg-background text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Last name</span>
+                <input type="text" value="Nordmann" class="w-full px-3.5 py-2.5 rounded border border-border bg-background text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Street address</span>
+              <input type="text" value="Storgata 14B" class="w-full px-3.5 py-2.5 rounded border border-border bg-background text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none">
+            </label>
+
+            <div class="grid grid-cols-3 gap-4">
+              <!-- Postcode in ERROR state -->
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Postcode</span>
+                <input type="text" inputmode="numeric" value="037" aria-invalid="true" aria-describedby="postcode-error" class="w-full px-3.5 py-2.5 rounded border-2 border-error bg-background text-body-lg text-on-surface tabular-nums focus:outline-none focus-visible:ring-2 focus-visible:ring-error">
+                <span id="postcode-error" role="alert" data-design-text-token="label-sm" class="font-label text-label-sm text-error">
+                  Postcode must be 4 digits, e.g. 0378
+                </span>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">City</span>
+                <input type="text" value="Oslo" class="w-full px-3.5 py-2.5 rounded border border-border bg-surface text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Country</span>
+                <input type="text" value="Norway" disabled class="w-full px-3.5 py-2.5 rounded border border-border bg-surface text-body-lg text-on-surface-variant cursor-not-allowed">
+              </label>
+            </div>
+
+            <!-- Delivery Options as Radio Cards -->
+            <div class="flex flex-col gap-3 pt-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Delivery method</span>
+
+              <label class="flex items-center justify-between gap-4 p-4 rounded-md border-2 border-primary bg-primary-container/30 cursor-pointer">
+                <span class="flex items-center gap-3">
+                  <input type="radio" name="delivery" checked class="w-4 h-4 text-primary border-outline-variant focus:ring-primary">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Home delivery – Posten, 2–5 days</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">199 kr</span>
+              </label>
+
+              <label class="flex items-center justify-between gap-4 p-4 rounded-md border border-border bg-background hover:border-primary cursor-pointer transition-colors">
+                <span class="flex items-center gap-3">
+                  <input type="radio" name="delivery" class="w-4 h-4 text-primary border-outline-variant focus:ring-primary">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Pick-up point – Bring, 2–4 days</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">99 kr</span>
+              </label>
+
+              <label class="flex items-center justify-between gap-4 p-4 rounded-md border border-border bg-background hover:border-primary cursor-pointer transition-colors">
+                <span class="flex items-center gap-3">
+                  <input type="radio" name="delivery" class="w-4 h-4 text-primary border-outline-variant focus:ring-primary">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Collect in Oslo</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-success-container">Free</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Section 3: Payment -->
+          <section class="bg-background border border-border rounded-md p-6 flex flex-col gap-5">
+            <div class="flex items-center gap-3 pb-4 border-b border-border">
+              <span class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">3</span>
+              </span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Payment</h2>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <!-- Vipps (Selected) -->
+              <label class="flex flex-col gap-1.5 p-4 rounded-md border-2 border-primary bg-primary-container/30 cursor-pointer">
+                <span class="flex items-center justify-between gap-4">
+                  <span class="flex items-center gap-3">
+                    <input type="radio" name="payment" checked class="w-4 h-4 text-primary border-outline-variant focus:ring-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Vipps</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded bg-accent text-on-accent font-label text-label-sm">Vipps</span>
+                </span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pl-7">
+                  You&#39;ll confirm the payment in the Vipps app.
+                </span>
+              </label>
+
+              <!-- Card -->
+              <label class="flex items-center justify-between gap-4 p-4 rounded-md border border-border bg-background hover:border-primary cursor-pointer transition-colors">
+                <span class="flex items-center gap-3">
+                  <input type="radio" name="payment" class="w-4 h-4 text-primary border-outline-variant focus:ring-primary">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Card (Visa/Mastercard)</span>
+                </span>
+                <span class="flex items-center gap-2">
+                  <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded border border-border bg-surface text-on-surface font-label text-label-sm">Visa</span>
+                  <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded border border-border bg-surface text-on-surface font-label text-label-sm">Mastercard</span>
+                </span>
+              </label>
+
+              <!-- Bank transfer -->
+              <label class="flex items-center justify-between gap-4 p-4 rounded-md border border-border bg-background hover:border-primary cursor-pointer transition-colors">
+                <span class="flex items-center gap-3">
+                  <input type="radio" name="payment" class="w-4 h-4 text-primary border-outline-variant focus:ring-primary">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Bank transfer</span>
+                </span>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">account_balance</span>
+              </label>
+            </div>
+
+            <!-- Terms Checkbox -->
+            <label class="flex items-center gap-3 pt-2 cursor-pointer">
+              <input type="checkbox" class="w-4 h-4 rounded-sm border-outline-variant text-primary focus:ring-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                I accept the <a href="#terms" class="text-primary underline">terms of sale and the 14-day return policy</a>
+              </span>
+            </label>
+          </section>
+        </form>
+
+        <!-- 3. RIGHT (40%): Order Summary -->
+        <aside aria-label="Order summary" class="bg-background border border-border rounded-md p-6 flex flex-col gap-5">
+          <div class="flex items-baseline justify-between pb-4 border-b border-border">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Order summary</h2>
+            <a href="#cart" class="text-primary hover:underline">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Edit cart</span>
+            </a>
+          </div>
+
+          <!-- Items with thumbnails -->
+          <div class="flex flex-col gap-4 pb-4 border-b border-border">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-16 aspect-[4/3] bg-surface rounded overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIIlbkCK51r5UypsorS39mjS25-7Ul1d3gHAmmwk1OqooxUbQib64k78D6XUZCusmgrC0WdRUfQcGLV4oOyp4J24XIVJ8WpitEqPFozFYxtwe1ZCFmVtK0IkdX1Ly2u2tBannrwrTjWGTtmh07Tdn21E2eifSqVpEGofVBCbdO1g0m98DbRVvnUcbI2-cKIiVvKADmIF7S-irNx2PbDhV7RPRPgwuDL1Dim7IT54s90vn5QyElutTxbUpWNw" alt="Mercedes 300S" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Mercedes 300S</p>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Red · Qty 1</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums shrink-0">2 998 kr</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-16 aspect-[4/3] bg-surface rounded overflow-hidden shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNvGJpLkgjivu6safbu3pwbc09wQQJSqq3H7tc4-ozZJIW99P9i_dunD-tNO8fSxBK0ItemQ0BtQYrI30o6xVTRzHy6kU_-oVJ1YnVHSfwU9YIp3aTWg5JQQo4O9JaoOZmUXToCExH2EYm8eSZzW1HawfFeGhTpFrNvStG9BxQ_zAd2rCrVcfnyzs13Bo6lNLl86gc3jGM9WTcEzinjk78TC9-A6ulPVXPaWknQFjrwVImknpX" alt="RC Monster Truck 1:16" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">RC Monster Truck 1:16</p>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Red/Black · Qty 1</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums shrink-0">649 kr</span>
+            </div>
+          </div>
+
+          <!-- Totals -->
+          <div class="flex flex-col gap-2.5 pb-4 border-b border-border">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Subtotal</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">3 647 kr</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Delivery (Posten)</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">199 kr</span>
+            </div>
+          </div>
+
+          <div class="flex items-baseline justify-between">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Total incl. VAT</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">3 846 kr</span>
+          </div>
+
+          <!-- Orange Place Order CTA -->
+          <button type="button" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="w-full h-12 px-6 rounded bg-accent text-on-accent hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Place order – 3 846 kr</span>
+          </button>
+
+          <!-- 4. Reassurance text -->
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant text-center">
+            You won&#39;t be charged until you confirm in Vipps.
+          </p>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Simple Checkout Footer -->
+  <footer class="bg-background border-t border-border py-6">
+    <div class="max-w-[1280px] mx-auto px-page-margin flex items-center justify-between gap-6">
+      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+        © Arngren · Oslo, Norway
+      </span>
+      <nav aria-label="Checkout legal links" class="flex items-center gap-6">
+        <a href="#delivery" class="text-on-surface-variant hover:text-primary hover:underline">
+          <span data-design-text-token="body-md" class="font-body text-body-md">Delivery</span>
+        </a>
+        <a href="#returns" class="text-on-surface-variant hover:text-primary hover:underline">
+          <span data-design-text-token="body-md" class="font-body text-body-md">Returns</span>
+        </a>
+        <a href="#privacy" class="text-on-surface-variant hover:text-primary hover:underline">
+          <span data-design-text-token="body-md" class="font-body text-body-md">Privacy</span>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+</body></html>

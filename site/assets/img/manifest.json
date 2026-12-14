@@ -1,0 +1,199 @@
+{
+  "stock/hero-child-ride-on.jpg": {
+    "alt": "Smiling child driving a red electric ride-on convertible car outdoors",
+    "pages": [
+      "home",
+      "product"
+    ]
+  },
+  "stock/ev-charging-norway.jpg": {
+    "alt": "Electric Vehicles",
+    "pages": [
+      "home",
+      "search-empty"
+    ]
+  },
+  "stock/e-bike-rider.jpg": {
+    "alt": "E-Bikes",
+    "pages": [
+      "home",
+      "search-empty"
+    ]
+  },
+  "stock/ride-on-row.jpg": {
+    "alt": "Kids&#39; Ride-Ons",
+    "pages": [
+      "home",
+      "search-empty"
+    ]
+  },
+  "stock/rc-buggy.jpg": {
+    "alt": "RC &amp; Hobby",
+    "pages": [
+      "home"
+    ]
+  },
+  "stitch-electronics.jpg": {
+    "alt": "Electronics",
+    "pages": [
+      "home",
+      "search-empty"
+    ]
+  },
+  "stock/robot-mower-garden.jpg": {
+    "alt": "Home &amp; Garden",
+    "pages": [
+      "home",
+      "search-empty"
+    ]
+  },
+  "stock/cordless-drill.jpg": {
+    "alt": "Outdoor &amp; Tools",
+    "pages": [
+      "home",
+      "search-empty"
+    ]
+  },
+  "stock/red-roadster.jpg": {
+    "alt": "Mercedes 300S kids&#39; electric car",
+    "pages": [
+      "home",
+      "category",
+      "product",
+      "compare",
+      "search",
+      "search-empty",
+      "cart",
+      "cart-empty",
+      "checkout",
+      "confirmation"
+    ]
+  },
+  "stitch-land-rover-defender.jpg": {
+    "alt": "Land Rover Defender kids&#39; electric car",
+    "pages": [
+      "home",
+      "category",
+      "compare",
+      "search-empty",
+      "cart-empty"
+    ]
+  },
+  "stock/grey-racer.jpg": {
+    "alt": "BMW i8 kids&#39; electric car",
+    "pages": [
+      "home",
+      "category",
+      "search-empty",
+      "cart-empty"
+    ]
+  },
+  "stock/vintage-jeep-ride-on.jpg": {
+    "alt": "Polaris electric jeep",
+    "pages": [
+      "home",
+      "search-empty",
+      "cart-empty"
+    ]
+  },
+  "stock/vintage-truck-ride-on.jpg": {
+    "alt": "Ford Ranger Pickup",
+    "pages": [
+      "category"
+    ]
+  },
+  "stock/yellow-roadster.jpg": {
+    "alt": "Ferrari LaFerrari",
+    "pages": [
+      "category"
+    ]
+  },
+  "stitch-mercedes-g55.jpg": {
+    "alt": "Mercedes G55",
+    "pages": [
+      "category",
+      "product",
+      "search"
+    ]
+  },
+  "stitch-mercedes-ml63.jpg": {
+    "alt": "Mercedes ML63",
+    "pages": [
+      "category",
+      "product",
+      "search"
+    ]
+  },
+  "stock/blue-racer.jpg": {
+    "alt": "Volvo XC90",
+    "pages": [
+      "category",
+      "product"
+    ]
+  },
+  "stock/audi-ride-on.jpg": {
+    "alt": "Audi Q7 SUV",
+    "pages": [
+      "category",
+      "product",
+      "compare"
+    ]
+  },
+  "stock/rc-transmitter.jpg": {
+    "alt": "Parental 2.4 GHz remote control",
+    "pages": [
+      "product"
+    ]
+  },
+  "stock/rc-mustang.jpg": {
+    "alt": "Mercedes RC car 1:14",
+    "pages": [
+      "search"
+    ]
+  },
+  "stock/toddler-car.jpg": {
+    "alt": "Mercedes AMG GT kids&#39; car",
+    "pages": [
+      "search"
+    ]
+  },
+  "stock/rc-touring-car.jpg": {
+    "alt": "Mercedes Unimog RC truck",
+    "pages": [
+      "search"
+    ]
+  },
+  "stitch-illustration-of-a-magnifying-glass-next-to-a-hov.jpg": {
+    "alt": "Illustration of a magnifying glass next to a hoverboard",
+    "pages": [
+      "search-empty"
+    ]
+  },
+  "stock/rc-monster-truck.jpg": {
+    "alt": "RC &amp; Hobby",
+    "pages": [
+      "search-empty",
+      "cart",
+      "checkout",
+      "confirmation"
+    ]
+  },
+  "stitch-friendly-illustration-of-an-empty-cart-with-a-to.jpg": {
+    "alt": "Friendly illustration of an empty cart with a toy car and telescope",
+    "pages": [
+      "cart-empty"
+    ]
+  },
+  "stitch-about-showroom.jpg": {
+    "alt": "Arngren electric vehicle and kids&#39; ride-on showroom in Oslo",
+    "pages": [
+      "about"
+    ]
+  },
+  "stitch-small-red-electric-toy-car-that-has-driven-off-a.jpg": {
+    "alt": "Small red electric toy car that has driven off a road sign",
+    "pages": [
+      "404"
+    ]
+  }
+}

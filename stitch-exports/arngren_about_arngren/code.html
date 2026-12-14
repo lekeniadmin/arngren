@@ -1,0 +1,420 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Arngren — Electric fun since 2004</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#F97316',
+        'on-accent': '#0F172A',
+        'accent-container': '#FFEDE6',
+        'on-accent-container': '#552100',
+        'background': '#FFFFFF',
+        'on-background': '#0F172A',
+        'surface': '#F5F7FA',
+        'on-surface': '#0F172A',
+        'surface-variant': '#EBF1FF',
+        'on-surface-variant': '#475569',
+        'border': '#E2E8F0',
+        'outline': '#475569',
+        'outline-variant': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-container': '#C5FFC8',
+        'on-success-container': '#003914',
+        'warning': '#D97706',
+        'on-warning': '#2F1500',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#4D2600',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.6px', fontWeight: '200' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1.28px', fontWeight: '200' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;500;600;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body id="top" class="bg-background text-on-background font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-surface border-b border-border text-on-surface-variant">
+    <div class="max-w-[1280px] mx-auto px-page-margin py-2 flex items-center justify-between gap-4">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+        Free take-back of old electronics · CE-approved products
+      </p>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+        Customer service Mon–Fri 09–17
+      </p>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="bg-background border-b border-border">
+    <div class="max-w-[1280px] mx-auto px-page-margin py-4 flex items-center justify-between gap-8">
+      <a href="#top" aria-label="Arngren Home" class="shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+        <span data-component-id="typography-monogram-light" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-primary select-none">AG</span>
+      </a>
+
+      <form role="search" class="flex-1 max-w-[640px] min-w-[560px]">
+        <div data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center w-full">
+          <span aria-hidden="true" class="absolute left-3.5 text-on-surface-variant flex items-center pointer-events-none">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </span>
+          <input type="search" aria-label="Search products" placeholder="Search e-bikes, kids&#39; cars, RC toys…" class="w-full pl-11 pr-14 py-2.5 rounded border border-border bg-surface text-body-lg text-on-surface placeholder:text-on-surface-variant focus:bg-background focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none transition-colors duration-state-change">
+          <button type="submit" aria-label="Search" class="absolute right-1.5 w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="flex items-center gap-6 shrink-0">
+        <a href="#help" class="flex items-center gap-2 text-on-surface hover:text-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm py-1">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">help_outline</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Help</span>
+        </a>
+
+        <a href="#cart" class="relative flex items-center gap-2 text-on-surface hover:text-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm py-1">
+          <span class="relative flex items-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_cart</span>
+            <span data-design-text-token="label-sm" class="absolute -top-2 -right-2 min-w-4 h-4 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center leading-none">2</span>
+          </span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Cart</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Category Navigation Bar (7 items) -->
+    <nav aria-label="Product categories" class="border-t border-border bg-background">
+      <div class="max-w-[1280px] mx-auto px-page-margin">
+        <ul class="flex items-center justify-between gap-4">
+          <li>
+            <a href="#electric-vehicles" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Electric Vehicles</span>
+            </a>
+          </li>
+          <li>
+            <a href="#e-bikes" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">E-Bikes</span>
+            </a>
+          </li>
+          <li>
+            <a href="#kids-ride-ons" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Kids&#39; Ride-Ons</span>
+            </a>
+          </li>
+          <li>
+            <a href="#rc-hobby" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">RC &amp; Hobby</span>
+            </a>
+          </li>
+          <li>
+            <a href="#electronics" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Electronics</span>
+            </a>
+          </li>
+          <li>
+            <a href="#home-garden" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Home &amp; Garden</span>
+            </a>
+          </li>
+          <li>
+            <a href="#outdoor-tools" class="block py-3.5 text-on-surface hover:text-primary border-b-2 border-transparent transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Outdoor &amp; Tools</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 bg-background pb-section-lg">
+
+    <!-- 1. Hero with Large Thin AG Monogram & H1 -->
+    <section class="bg-surface border-b border-border py-16">
+      <div class="max-w-[840px] mx-auto px-page-margin text-center flex flex-col items-center gap-4">
+        <div class="px-6 py-3 rounded-lg bg-primary-container border border-border">
+          <span data-component-id="typography-monogram-light" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-primary select-none">AG</span>
+        </div>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+          Electric fun since 2004
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+          Oslo-based specialist in electric vehicles, kids&#39; ride-on cars, e-bikes, and RC hobby gear.
+        </p>
+      </div>
+    </section>
+
+    <div class="max-w-[1280px] mx-auto px-page-margin pt-12 flex flex-col gap-section">
+
+      <!-- 2. Short Story Section (2 columns: text + showroom photo) -->
+      <section aria-labelledby="story-heading" class="grid grid-cols-12 gap-10 items-center">
+        <div class="col-span-6 flex flex-col gap-4">
+          <h2 id="story-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+            Our story
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface max-w-prose text-pretty">
+            Arngren started in Oslo in 2004 and has grown into one of Norway&#39;s widest selections of electric vehicles, ride-ons for kids, RC and hobby products.
+          </p>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            From our warehouse and workshop in Oslo, we ship across Norway with Posten and Bring, stock spare parts for every model we sell, and welcome customers who want to collect their orders in person.
+          </p>
+        </div>
+
+        <div class="col-span-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlMiwGBhPAERTKSnm-BwwGsVAYrW5fUrxvTLmFRxlr4Cm-BmXvcjcEmC7Ymbyi4FnT4a7BsQgfPLz0FYglxufKp5JKG7FxH-_SMKeC2Kl2S2CfkJ6XA1DUv9iy2RIYQO7P4sepluCsGCabVrhpwDoVMw6KO9aQLri_XBU8ZMyXBSEOa25PkBPZufPEER_sjvjfSkif3LsPJtZxUR1cL2GSGNp2RL5VNJdGivxYVJI328SokW991S1SlQ" alt="Arngren electric vehicle and kids&#39; ride-on showroom in Oslo" class="w-full aspect-[4/3] object-cover rounded-md border border-border">
+        </div>
+      </section>
+
+      <!-- 3. Row of 4 Key-Number Stats -->
+      <section aria-label="Key figures" class="grid grid-cols-4 gap-6 items-stretch">
+        <div class="h-full bg-surface border border-border rounded-md p-6 flex flex-col justify-between gap-2">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">Since 2004</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Over 20 years serving Norwegian families and hobbyists
+          </p>
+        </div>
+
+        <div class="h-full bg-surface border border-border rounded-md p-6 flex flex-col justify-between gap-2">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">1 000+ products</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Electric vehicles, ride-ons, e-bikes, RC &amp; electronics
+          </p>
+        </div>
+
+        <div class="h-full bg-surface border border-border rounded-md p-6 flex flex-col justify-between gap-2">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">1-year warranty</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            1-year warranty on everything, backed by our Oslo workshop
+          </p>
+        </div>
+
+        <div class="h-full bg-surface border border-border rounded-md p-6 flex flex-col justify-between gap-2">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Free take-back</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Free take-back of old electronics when we deliver
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. What we stand for: 3 Value Cards -->
+      <section aria-labelledby="values-heading">
+        <h2 id="values-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-6">
+          What we stand for
+        </h2>
+        <div class="grid grid-cols-3 gap-6 items-stretch">
+
+          <div class="h-full bg-background border border-border rounded-md p-6 flex flex-col gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mb-1.5">
+                Safe &amp; CE-approved
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Every ride-on car, e-bike, and charger meets European and Norwegian safety standards with clear age guidance.
+              </p>
+            </div>
+          </div>
+
+          <div class="h-full bg-background border border-border rounded-md p-6 flex flex-col gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">sell</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mb-1.5">
+                Honest prices
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                The price you see is the price you pay — all totals include Norwegian VAT and delivery costs are shown upfront.
+              </p>
+            </div>
+          </div>
+
+          <div class="h-full bg-background border border-border rounded-md p-6 flex flex-col gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">recycling</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mb-1.5">
+                Recycling with RENAS
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                As a proud member of RENAS, we take back your old electronics and batteries for safe recycling at no cost.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Closing Call-to-Action Band -->
+      <section class="bg-surface border border-border rounded-md p-10 flex items-center justify-between gap-8">
+        <div>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">
+            Ready to find something fun?
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">
+            Explore kids&#39; ride-ons, e-bikes, RC vehicles, and everyday electronics.
+          </p>
+        </div>
+
+        <a href="#categories" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-opacity duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop all categories</span>
+        </a>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary pt-12 pb-8 mt-auto">
+    <div class="max-w-[1280px] mx-auto px-page-margin">
+      <div class="grid grid-cols-4 gap-8 pb-10 border-b border-on-primary/15">
+        <div>
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-4">Shop</h3>
+          <ul class="flex flex-col gap-2.5">
+            <li><a href="#electric-vehicles" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Electric Vehicles</span></a></li>
+            <li><a href="#e-bikes" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">E-Bikes</span></a></li>
+            <li><a href="#kids-ride-ons" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Kids&#39; Ride-Ons</span></a></li>
+            <li><a href="#rc-hobby" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">RC &amp; Hobby</span></a></li>
+            <li><a href="#electronics" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Electronics</span></a></li>
+            <li><a href="#home-garden" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Home &amp; Garden</span></a></li>
+            <li><a href="#outdoor-tools" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Outdoor &amp; Tools</span></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-4">Customer service</h3>
+          <ul class="flex flex-col gap-2.5">
+            <li><a href="#help" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Help centre</span></a></li>
+            <li><a href="#delivery" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Delivery</span></a></li>
+            <li><a href="#returns" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Returns</span></a></li>
+            <li><a href="#warranty" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Warranty</span></a></li>
+            <li><a href="#contact" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Contact</span></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-4">About</h3>
+          <ul class="flex flex-col gap-2.5">
+            <li><a href="#about" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">About Arngren</span></a></li>
+            <li><a href="#since-2004" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Since 2004</span></a></li>
+            <li><a href="#recycling" class="text-body-md text-primary-container hover:text-on-primary transition-colors"><span data-design-text-token="body-md">Recycling</span></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-4">Newsletter</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-container mb-4">
+            New electric ride-ons and seasonal offers, once a month.
+          </p>
+          <form class="flex flex-col gap-2.5">
+            <input id="footer-email" type="email" aria-label="Email address" placeholder="you@example.no" class="w-full px-3.5 py-2.5 rounded border border-border bg-background text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container">
+            <button type="submit" class="w-full py-2.5 px-4 rounded bg-primary-container text-on-primary-container hover:bg-background transition-colors">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Subscribe</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="pt-8 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <span data-component-id="typography-monogram-dark" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-primary select-none">AG</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-primary-container">
+            © Arngren · Oslo, Norway
+          </span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span data-design-text-token="label-sm" class="px-3 py-1 rounded bg-background text-on-surface font-label text-label-sm">Vipps</span>
+          <span data-design-text-token="label-sm" class="px-3 py-1 rounded bg-background text-on-surface font-label text-label-sm">Visa</span>
+          <span data-design-text-token="label-sm" class="px-3 py-1 rounded bg-background text-on-surface font-label text-label-sm">Mastercard</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

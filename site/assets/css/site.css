@@ -1,0 +1,26 @@
+/* Small additions on top of the Stitch Tailwind styles. */
+
+/* The hidden attribute must win over Tailwind display utilities like .flex */
+[hidden] { display: none !important; }
+
+/* List view on category/search pages */
+.ag-list > article { flex-direction: row; align-items: center; gap: 1.5rem; }
+.ag-list > article .ag-card-main { display: flex; align-items: center; gap: 1.5rem; flex: 1; }
+.ag-list > article .ag-card-media { width: 200px; flex-shrink: 0; margin-bottom: 0; }
+.ag-list > article > footer { min-width: 240px; margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Toast entrance */
+.ag-toast { animation: ag-toast-in 180ms ease-out; }
+@keyframes ag-toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ag-toast { animation: none; } * { scroll-behavior: auto !important; } }
+
+/* Visible keyboard focus everywhere (WCAG 2.4.7) */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid #1E3A5F; outline-offset: 2px;
+}
+
+/* Print: receipt only */
+@media print {
+  header, nav, footer, #ag-toast, #ag-compare-bar, button, body > div:first-child { display: none !important; }
+  body { min-height: 0 !important; }
+}
