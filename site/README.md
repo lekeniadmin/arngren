@@ -12,6 +12,10 @@ python -m http.server 8000
 
 Opening `index.html` straight from disk also works, but a local server is closer to real hosting. Fonts, icons and Tailwind load from CDNs, so you need an internet connection.
 
+## Deploy to Netlify
+
+The repository includes a root-level `netlify.toml` that publishes this `site/` folder. No build command is needed. Keep Netlify's base directory set to the repository root.
+
 ## Pages
 
 | Page | File | Notes |
